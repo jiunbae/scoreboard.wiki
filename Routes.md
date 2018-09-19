@@ -42,3 +42,23 @@ Routes API and examples
     - ***POST***: try login
 - `/logout/`
     - ***POST***: try logout
+
+## Examples
+
+This is API examples using CLI or python.
+
+- login
+
+- logout
+    just post to `/logout/`
+
+- create user
+
+- create challenge
+
+- create submission
+
+- create notice
+
+- create qna
+
