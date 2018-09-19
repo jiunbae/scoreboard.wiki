@@ -50,6 +50,7 @@ This is API examples using CLI or python.
 - login
 
 - logout
+
     just post to `/logout/`
 
 - create user
